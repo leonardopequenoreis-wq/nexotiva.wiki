@@ -1,5 +1,3 @@
-# Perguntas frequentes
-
 ## Sobre o projeto
 
 **Já posso usar na minha cooperativa?**

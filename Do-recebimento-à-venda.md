@@ -1,9 +1,7 @@
-# Do recebimento à venda
-
 Este é o caminho mais importante do programa. O produto entregue pelo cooperado **continua sendo dele** até que a cooperativa registre a autorização para vendê-lo.
 
 ```mermaid
-flowchart LR
+flowchart TB
     A["Colheita<br/>(anotação)"] -.-> B["Entrega<br/>registrada"]
     B --> C{"Conferência"}
     C -->|aceita| D["Custódia<br/>em nome do cooperado"]

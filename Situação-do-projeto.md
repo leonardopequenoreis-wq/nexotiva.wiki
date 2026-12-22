@@ -1,5 +1,3 @@
-# Situação do projeto
-
 *Informações de dezembro de 2026, versão 0.9.4.*
 
 ## Em resumo

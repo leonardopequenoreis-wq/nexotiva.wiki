@@ -1,5 +1,3 @@
-# Rotina da cooperativa
-
 Uma rotina simples mantém os números confiáveis e protege o trabalho de todos. Adapte os prazos ao movimento da sua cooperativa.
 
 | Quando | O que fazer | Onde |

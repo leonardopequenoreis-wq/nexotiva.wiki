@@ -1,5 +1,3 @@
-# Glossário
-
 Termos usados nas telas, nos relatórios e nesta wiki.
 
 ## Produto e estoque

@@ -1,5 +1,3 @@
-# Cópias de segurança
-
 Os dados ficam somente no computador da cooperativa. Se ele quebrar ou for roubado, **só a cópia de segurança recupera o trabalho**. Apenas o Administrador cria e restaura cópias.
 
 ## Como fazer

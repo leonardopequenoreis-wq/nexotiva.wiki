@@ -1,5 +1,3 @@
-# Desenvolvimento e contribuição
-
 Contribuições são bem-vindas em código, testes, documentação, acessibilidade e relatos de uso. As regras oficiais estão no [CONTRIBUTING](https://github.com/leonardopequenoreis-wq/nexotiva/blob/main/CONTRIBUTING.md).
 
 ## Formas de contribuir
@@ -38,13 +36,11 @@ Confira também:
 
 ## Como a mudança é aceita
 
-```mermaid
-flowchart LR
-    A["Pull request"] --> B["Verificações<br/>automáticas"]
-    B --> C["Revisão do<br/>mantenedor"]
-    C --> D["Conversas<br/>resolvidas"]
-    D --> E["Merge por rebase"]
-```
+1. O pull request é aberto.
+2. As verificações automáticas são executadas.
+3. O mantenedor revisa a mudança.
+4. As conversas da revisão são resolvidas.
+5. A mudança entra na `main` por rebase.
 
 A `main` é protegida e não aceita envio direto. Na primeira contribuição de uma pessoa, a execução automática depende da aprovação do mantenedor.
 

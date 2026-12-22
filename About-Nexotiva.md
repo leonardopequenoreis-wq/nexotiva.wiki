@@ -1,5 +1,3 @@
-# About Nexotiva
-
 **Nexotiva** is an open-source, offline-first Windows desktop application for rural, agroextractivist and family-farming cooperatives, designed with the Brazilian Amazon in mind. It covers members, production, deliveries, inventory, sales, cash flow, costs and reports. All data stays on the cooperative's own computer.
 
 > **Status: test version (0.9.4).** It is not yet recommended for real cooperative data, and no installer has been published.

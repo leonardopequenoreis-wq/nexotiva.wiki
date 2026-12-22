@@ -1,5 +1,3 @@
-# Arquitetura
-
 O Nexotiva é um aplicativo desktop em camadas, escrito em Python, com banco de dados local. Esta página dá a visão geral. Os detalhes estão nos documentos indicados no fim.
 
 ```mermaid

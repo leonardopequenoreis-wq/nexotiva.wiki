@@ -1,5 +1,3 @@
-# Uso em mais de um computador
-
 Cada computador, chamado de **estação**, tem a própria base e trabalha de forma independente. As novidades são trocadas por arquivos, levados em pendrive ou por outro meio. Não há servidor nem conexão direta entre as estações.
 
 ```mermaid

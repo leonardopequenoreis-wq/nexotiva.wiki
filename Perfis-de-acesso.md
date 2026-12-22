@@ -1,5 +1,3 @@
-# Perfis de acesso
-
 Cada pessoa entra com o próprio usuário e recebe um dos cinco perfis. O programa nega por padrão: o que não está liberado para o perfil fica bloqueado, também fora da tela.
 
 ## O que cada perfil pode fazer

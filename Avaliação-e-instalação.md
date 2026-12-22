@@ -1,5 +1,3 @@
-# Avaliação e instalação
-
 Ainda não há instalador publicado. Esta página mostra como avaliar o programa a partir do código-fonte, em uma pasta de dados separada e com dados fictícios.
 
 > **Não use dados reais na avaliação.** Veja [Situação do projeto](Situação-do-projeto).

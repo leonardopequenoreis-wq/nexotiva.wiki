@@ -1,5 +1,3 @@
-# Segurança e privacidade
-
 O Nexotiva guarda dados pessoais e financeiros. Esta página resume o que o programa protege e o que depende da cooperativa. A referência completa é a [política de segurança](https://github.com/leonardopequenoreis-wq/nexotiva/blob/main/SECURITY.md).
 
 ## O que o programa faz
