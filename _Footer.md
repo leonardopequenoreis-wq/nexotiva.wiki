@@ -1,0 +1,1 @@
+Nexotiva 0.9.4, versão de testes · [Repositório](https://github.com/leonardopequenoreis-wq/nexotiva) · [Licença Apache 2.0](https://github.com/leonardopequenoreis-wq/nexotiva/blob/main/LICENSE) · [Relatar vulnerabilidade](https://github.com/leonardopequenoreis-wq/nexotiva/security/advisories/new)
